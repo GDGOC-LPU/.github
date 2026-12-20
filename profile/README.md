@@ -52,7 +52,7 @@ Our mission is to create an inclusive environment where students can **learn, ex
 | **GDG Community Platform** | [gdg.community.dev/gdg-on-campus-lovely-professional-university-phagwara-india](https://gdg.community.dev/gdg-on-campus-lovely-professional-university-phagwara-india/) |
 | **WhatsApp Community** | [Join GDG LPU on WhatsApp](https://chat.whatsapp.com/Cq4aE8mkt2dINSzqXZPVQj) |
 | **GitHub Organization** | [github.com/GDGOC-LPU](https://github.com/GDGOC-LPU) |
-| **LinkedIn** | [linkedin.com/company/gdglpu](https://www.linkedin.com/company/gdglpu/) |
+| **LinkedIn** | [linkedin.com/company/gdgoclpu](https://www.linkedin.com/company/gdgoclpu/) |
 | **Instagram** | [instagram.com/gdglpu](https://www.instagram.com/gdglpu/) |
 | **X / Twitter** | [x.com/Gdglpu](https://x.com/Gdglpu) |
 | **Facebook** | [facebook.com/gdglpu](https://www.facebook.com/gdglpu/) |
